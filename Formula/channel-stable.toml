@@ -2,9 +2,9 @@ schema-version = 1
 kind = "aos-channel"
 product = "unicity-aos-ce"
 channel = "stable"
-generation = 10
-published-at = "2026-11-23T12:46:27Z"
-expires-at = "2026-12-23T12:46:27Z"
+generation = 11
+published-at = "2026-12-28T12:44:58Z"
+expires-at = "2027-01-27T12:44:58Z"
 
 [release]
 repository = "unicity-aos/aos-ce"
